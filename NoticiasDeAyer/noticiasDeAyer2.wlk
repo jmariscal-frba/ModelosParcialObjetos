@@ -14,7 +14,7 @@ class Noticia{
     method esImportante() = self.gradoDeImportancia() >= 8
     method esReciente() {
         const hoy = new Date()
-        return fechaDePublicacion <= hoy && (hoy - fechaDePublicacion) < 3 
+        return self.fechaDePublicacion() <= hoy && (hoy - self.fechaDePublicacion()) < 3 
         // La fecha de publicacion es menor al dia de hoy, y la diferencia de dias tiene que ser menor a 3 dias
     }
     method criterioDeNoticia()  // Anonimo para redefinir en cada herencia
